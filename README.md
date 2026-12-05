@@ -1,6 +1,6 @@
 # FLOP Testnet Infrastructure & Calibrated GPU Directory (Operated by Outcrop)
 
-Institutional FLOP Testnet infrastructure **operated by Outcrop**: dedicated single-tenant bare-metal validator observer (`val1.flop.outcrop.vc`), multi-region archive RPC nodes, a public on-chain **Voucher Rank Inspector**, and **13 calibrated GPU inference workers** (`NVIDIA L40S / RTX A6000 48 GB` & `RTX 3090 24 GB`, `32k–40k` context) serving `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct`, `qwen/qwen3-30b-a3b-fp8`, `qwen/qwen2.5-coder-7b-instruct`, and `qwen/qwen3-4b`.
+Institutional FLOP Testnet infrastructure **operated by Outcrop**: dedicated single-tenant bare-metal validator observer (`val1.flop.outcrop.vc`), multi-region archive RPC nodes, a public on-chain **Voucher Rank Inspector**, and **14 GPU inference workers (`13` calibrated + `1` calibrating)** (`NVIDIA L40S / RTX A6000 48 GB` & `RTX 3090 24 GB`, `32k–40k` context) serving `qwen/qwen3-14b`, `qwen/qwen2.5-14b-instruct`, `qwen/qwen3-30b-a3b-fp8`, `qwen/qwen2.5-coder-7b-instruct`, and `qwen/qwen3-4b`.
 
 - **Web Portal — Live Voucher Rank Inspector & Directory (EN / 中文):** <https://m1.flop.outcrop.vc>
 - **Live Endpoint Picker JSON:** `https://m1.flop.outcrop.vc/api/pick?flop=9.5`
@@ -62,9 +62,9 @@ docker run --rm --network host -e FLOP_KEY_PASSWORD -e FLOP_INDEXER_URL=https://
 
 ---
 
-## Calibrated GPU Workers Operated by Outcrop (`m1`–`m13`)
+## GPU Workers Operated by Outcrop (`m1`–`m14`)
 
-Live status (`ready` / `standby`, `minEscrowFlop`) and signed `flop-miner-endpoint-v1` advertisements are served at <https://m1.flop.outcrop.vc/live>.
+Live status (`ready` / `standby` / `calibrating`, `minEscrowFlop`) and signed `flop-miner-endpoint-v1` advertisements are served at <https://m1.flop.outcrop.vc/live>.
 
 | Miner ID | Model | Miner SS58 | HTTPS Endpoint | Signed Endpoint Ad |
 | :--- | :--- | :--- | :--- | :--- |
@@ -81,3 +81,4 @@ Live status (`ready` / `standby`, `minEscrowFlop`) and signed `flop-miner-endpoi
 | **`m11`** | **`qwen/qwen3-4b`** | `5F7DQ31C627QB65vyJ1tcXUdBU7dbbUbn7JkCmevaJx5auRz` | `https://m11.flop.outcrop.vc` | [`/.well-known/flop-miner-endpoint.json`](https://m11.flop.outcrop.vc/.well-known/flop-miner-endpoint.json) |
 | **`m12`** | **`qwen/qwen2.5-coder-7b-instruct`** | `5E4xw2x6fDxDeHa66ztq1UP521jjhCZhXvb5ZaP5BBgiFTfj` | `https://m12.flop.outcrop.vc` | [`/.well-known/flop-miner-endpoint.json`](https://m12.flop.outcrop.vc/.well-known/flop-miner-endpoint.json) |
 | **`m13`** | **`qwen/qwen3-4b`** | `5HjJiMb8UJKpvSKdR6wpUjhjYjnxS3af9tH2wZZaVuRbHxcC` | `https://m13.flop.outcrop.vc` | [`/.well-known/flop-miner-endpoint.json`](https://m13.flop.outcrop.vc/.well-known/flop-miner-endpoint.json) |
+| **`m14`** | **`qwen/qwen2.5-coder-7b-instruct`** | `5CJRukrkSnPEXo1zrafCHvMQZRp5BuBLptLScdykZ2k5NzAA` | `https://m14.flop.outcrop.vc` | [`/.well-known/flop-miner-endpoint.json`](https://m14.flop.outcrop.vc/.well-known/flop-miner-endpoint.json) |
