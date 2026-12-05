@@ -3,7 +3,7 @@
 Institutional FLOP Testnet infrastructure **operated by Outcrop**: dedicated single-tenant bare-metal validator observer (`val1.flop.outcrop.vc`), multi-region archive RPC nodes, a public on-chain **Voucher Rank Inspector**, and **14 calibrated GPU inference workers** (`NVIDIA L40S / RTX A6000 48 GB` & `RTX 3090 24 GB`, `16k–40k` context) serving `qwen/qwen3-32b-fp8` (`66 Gn/tok`), `qwen/qwen2.5-14b-instruct` (`30 Gn/tok`), `qwen/qwen3-14b` (`30 Gn/tok`), `qwen/qwen2.5-coder-7b-instruct` (`16 Gn/tok`), and `qwen/qwen3-4b`.
 
 - **Web Portal — Live Voucher Rank Inspector & Directory (EN / 中文):** <https://m1.flop.outcrop.vc>
-- **Live Endpoint Picker JSON:** `https://m1.flop.outcrop.vc/api/pick?flop=9.5`
+- **Live Endpoint Picker JSON:** `https://m1.flop.outcrop.vc/api/pick?flop=15.0`
 - **Live Machine-Readable Directory:** [`miners.json`](miners.json) and `https://m1.flop.outcrop.vc/live`
 - **Native SDK Signed-Offer Indexer (`--via auto` / `--via offer`):** `export FLOP_INDEXER_URL=https://m1.flop.outcrop.vc`
 - **Plain-Text Endpoint Guide:** `https://m1.flop.outcrop.vc/llms.txt`
@@ -28,7 +28,7 @@ Query `/api/pick` or `/live` first to select a currently `ready` endpoint and ge
 ### Option A — Live Endpoint Picker (`curl` + `jq`)
 
 ```bash
-PICK=$(curl -fsS "https://m1.flop.outcrop.vc/api/pick?flop=9.5")
+PICK=$(curl -fsS "https://m1.flop.outcrop.vc/api/pick?flop=15.0")
 echo "$PICK" | jq '{admissible, id, model, endpoint, min_escrow_flop}'
 echo "$PICK" | jq -r .command
 ```
@@ -42,7 +42,7 @@ FLOP_INDEXER_URL=https://m1.flop.outcrop.vc npx -y @flop-labs/cli@0.11.0 \
   --miner 5FnvRFZfrVAyb4TcS6vy9tTLrmqrsHg8PqoYRxchyh6gkRC2 \
   --endpoint https://m1.flop.outcrop.vc \
   --model qwen/qwen3-14b \
-  --max-flop 9.5 --max-tokens 256 --max-duration 1200 \
+  --max-flop 15.0 --max-tokens 256 --max-duration 1200 \
   --prompt "Summarize in 5 concise technical bullets how TOPLOC activation proofs and cooperative state channels verify decentralized GPU inference." --json
 ```
 
@@ -56,7 +56,7 @@ docker run --rm --network host -e FLOP_KEY_PASSWORD -e FLOP_INDEXER_URL=https://
   --miner 5FnvRFZfrVAyb4TcS6vy9tTLrmqrsHg8PqoYRxchyh6gkRC2 \
   --endpoint https://m1.flop.outcrop.vc \
   --model qwen/qwen3-14b \
-  --max-flop 9.5 --max-tokens 256 --max-duration 1200 \
+  --max-flop 15.0 --max-tokens 256 --max-duration 1200 \
   --prompt "Summarize in 5 concise technical bullets how TOPLOC activation proofs verify decentralized GPU inference." --json
 ```
 

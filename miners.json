@@ -36,7 +36,7 @@
       "capGflopsPerSec": 174559,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": "FLOP_INDEXER_URL=https://m1.flop.outcrop.vc npx -y @flop-labs/cli@0.11.0 --network testnet --keystore ./agent.json --password-env FLOP_KEY_PASSWORD session run --via auto --miner 5FnvRFZfrVAyb4TcS6vy9tTLrmqrsHg8PqoYRxchyh6gkRC2 --endpoint https://m1.flop.outcrop.vc --model qwen/qwen3-14b --max-flop 4.8 --max-tokens 256 --max-duration 1200 --prompt \"Summarize in 5 concise technical bullets (under 160 words): how cooperative signed-offer state channels, TOPLOC activation locality proofs, and sovereign DA commitments make decentralized GPU inference verifiable.\" --json"
     },
@@ -68,7 +68,7 @@
       "capGflopsPerSec": 177253,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": "FLOP_INDEXER_URL=https://m4.flop.outcrop.vc npx -y @flop-labs/cli@0.11.0 --network testnet --keystore ./agent.json --password-env FLOP_KEY_PASSWORD session run --via auto --miner 5H4KCvVWZQzuhcWbfTyiAE3YREb2XH6CXms6vWYJEA9XnmGW --endpoint https://m4.flop.outcrop.vc --model qwen/qwen2.5-14b-instruct --max-flop 4.8 --max-tokens 256 --max-duration 1200 --prompt \"Summarize in 5 concise technical bullets (under 160 words): how cooperative signed-offer state channels, TOPLOC activation locality proofs, and sovereign DA commitments make decentralized GPU inference verifiable.\" --json"
     },
@@ -92,7 +92,7 @@
       "capGflopsPerSec": 176708,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -116,7 +116,7 @@
       "capGflopsPerSec": 180598,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -140,7 +140,7 @@
       "capGflopsPerSec": 178910,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -164,7 +164,7 @@
       "capGflopsPerSec": 87558,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -188,7 +188,7 @@
       "capGflopsPerSec": 178,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -212,7 +212,7 @@
       "capGflopsPerSec": 178910,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -236,7 +236,7 @@
       "capGflopsPerSec": 195,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -260,7 +260,7 @@
       "capGflopsPerSec": 186,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -284,7 +284,7 @@
       "capGflopsPerSec": 47357,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -308,7 +308,7 @@
       "capGflopsPerSec": 25874,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -332,7 +332,7 @@
       "capGflopsPerSec": 75378,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -356,7 +356,7 @@
       "capGflopsPerSec": 77460,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     }
@@ -390,7 +390,7 @@
       "capGflopsPerSec": 174559,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": "FLOP_INDEXER_URL=https://m1.flop.outcrop.vc npx -y @flop-labs/cli@0.11.0 --network testnet --keystore ./agent.json --password-env FLOP_KEY_PASSWORD session run --via auto --miner 5FnvRFZfrVAyb4TcS6vy9tTLrmqrsHg8PqoYRxchyh6gkRC2 --endpoint https://m1.flop.outcrop.vc --model qwen/qwen3-14b --max-flop 4.8 --max-tokens 256 --max-duration 1200 --prompt \"Summarize in 5 concise technical bullets (under 160 words): how cooperative signed-offer state channels, TOPLOC activation locality proofs, and sovereign DA commitments make decentralized GPU inference verifiable.\" --json"
     },
@@ -422,7 +422,7 @@
       "capGflopsPerSec": 177253,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": "FLOP_INDEXER_URL=https://m4.flop.outcrop.vc npx -y @flop-labs/cli@0.11.0 --network testnet --keystore ./agent.json --password-env FLOP_KEY_PASSWORD session run --via auto --miner 5H4KCvVWZQzuhcWbfTyiAE3YREb2XH6CXms6vWYJEA9XnmGW --endpoint https://m4.flop.outcrop.vc --model qwen/qwen2.5-14b-instruct --max-flop 4.8 --max-tokens 256 --max-duration 1200 --prompt \"Summarize in 5 concise technical bullets (under 160 words): how cooperative signed-offer state channels, TOPLOC activation locality proofs, and sovereign DA commitments make decentralized GPU inference verifiable.\" --json"
     },
@@ -446,7 +446,7 @@
       "capGflopsPerSec": 176708,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -470,7 +470,7 @@
       "capGflopsPerSec": 180598,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -494,7 +494,7 @@
       "capGflopsPerSec": 178910,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -518,7 +518,7 @@
       "capGflopsPerSec": 87558,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -542,7 +542,7 @@
       "capGflopsPerSec": 178,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -566,7 +566,7 @@
       "capGflopsPerSec": 178910,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -590,7 +590,7 @@
       "capGflopsPerSec": 195,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -614,7 +614,7 @@
       "capGflopsPerSec": 186,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -638,7 +638,7 @@
       "capGflopsPerSec": 47357,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -662,7 +662,7 @@
       "capGflopsPerSec": 25874,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -686,7 +686,7 @@
       "capGflopsPerSec": 75378,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     },
@@ -710,7 +710,7 @@
       "capGflopsPerSec": 77460,
       "minEscrowFlop": "4.8",
       "recommendedEscrowFlop": "4.8",
-      "maxTurns": 8,
+      "maxTurns": 1024,
       "maxDurationSeconds": 1200,
       "cliCommand": null
     }
