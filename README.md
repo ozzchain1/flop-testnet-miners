@@ -6,6 +6,7 @@ Public FLOP Testnet inference endpoints operated by Outcrop (`*.flop.outcrop.vc`
 - **Live Miner List:** `https://m1.flop.outcrop.vc/api/miners`
 - **Signed-Offer Indexer:** `export FLOP_INDEXER_URL=https://m1.flop.outcrop.vc`
 - **Portal / Wallet Lookup:** <https://m1.flop.outcrop.vc>
+- **Outcrop Compute (Models, Mining Benchmarks & Leaderboard):** <https://broker.outcrop.vc> ([Models](https://broker.outcrop.vc/models/) · [GPU Mining](https://broker.outcrop.vc/mining/) · [Leaderboard](https://broker.outcrop.vc/leaderboard/))
 
 > Wallets under common control with Outcrop must not route sessions to these endpoints.
 
